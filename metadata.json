@@ -1,0 +1,6 @@
+{
+  "name": "Open World India",
+  "description": "3D open-world driving game across Jammu & Kashmir, Mumbai, and Rajasthan with custom dream cars, landmarks, and dynamic time of day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
